@@ -14,6 +14,7 @@ Nom et prénom : anfel ines Mohamed belhadj
 ##Licence
 
 Ce projet est mis à disposition sous la licence MIT.
+
 #Méthode:
 Le taux de croissance est calculé
 surla phase exponentielle.
